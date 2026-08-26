@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.sr22insuranceaustintx.site" }],
+      "destination": "https://sr22insuranceaustintx.site/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.sr22insuranceaustintx.site" }],
+      "destination": "https://sr22insuranceaustintx.site/:path*",
+      "permanent": true
+    }
+  ]
+}
